@@ -130,8 +130,8 @@ export const projects = [
     badge: '600+ users',
     role: 'Creator & Developer',
     live: 'https://go-learning-lab.vercel.app',
-    desc: 'A browser-based interactive Go programming learning lab featuring an integrated code editor, terminal, and workspace. Built to help learners practice Go fundamentals hands-on, scaling to 600+ peak active users.',
-    tech: ['Go', 'Interactive Lab', 'Browser Workspace'],
+    desc: 'A browser-based interactive Go programming learning lab built with React and Supabase, featuring an integrated code editor, exercises, and workspace. Built to help learners practice Go fundamentals hands-on, scaling to 600+ peak active users.',
+    tech: ['React', 'Supabase'],
   },
   {
     image: '/osun.png',

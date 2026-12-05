@@ -71,17 +71,17 @@ function Projects() {
                   </div>
 
                   <a
-                    href={p.live}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="group mt-6 inline-flex items-center gap-2 font-semibold text-brand-700"
-                  >
-                    Visit live site
-                    <Icon
-                      name="external"
-                      className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-                    />
-                  </a>
+  href={p.live}
+  target="_blank"
+  rel="noreferrer"
+  className="group mt-6 inline-flex items-center gap-2 font-semibold text-brand-700"
+>
+  {p.cta || 'Visit live site'}
+  <Icon
+    name="external"
+    className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+  />
+</a>
                 </div>
               </article>
             </Reveal>

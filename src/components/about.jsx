@@ -55,7 +55,7 @@ function About() {
         <Reveal delay={0.1}>
           <p className="text-sm font-semibold uppercase tracking-wider text-brand-600">About me</p>
           <h2 className="neon-text mt-3 font-display text-3xl font-bold tracking-tight text-ink sm:text-4xl">
-            Engineer, founder, and educator — I own the whole build.
+            Backend developer, founder, and educator.
           </h2>
           <div className="mt-6 space-y-4 text-lg leading-relaxed text-ink-body">
             {profile.about.map((p, i) => (

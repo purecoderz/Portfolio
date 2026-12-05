@@ -123,6 +123,16 @@ export const projects = [
     desc: 'An interactive coding classroom platform I architected and self-hosted on Oracle Cloud Infrastructure. Features real-time WebSocket editors with live instructor access, client-side Python execution via Pyodide with automated grading, live classroom audio through MediaMTX, and Paystack webhook access gating backed by self-hosted PostgreSQL.',
     tech: ['Python', 'FastAPI', 'PostgreSQL', 'WebSockets', 'Pyodide', 'MediaMTX', 'OCI'],
   },
+{
+    image: '/webhook.jpeg',
+    name: 'Payment Webhook Processor',
+    badge: 'Open Source',
+    role: 'Backend Developer',
+    live: 'https://github.com/purecoderz/payment-webhook-processor',
+    cta: 'View source on GitHub',
+    desc: '...',
+    tech: ['Python', 'FastAPI', 'PostgreSQL', 'SQLAlchemy', 'Alembic', 'Pytest', 'HMAC-SHA256'],
+  },
   {
     // The file on disk is "gopher os.png" — the space has to be URL-encoded
     image: '/gopher%20os.png',
@@ -157,13 +167,13 @@ export const skillGroups = [
     dir: 'backend/',
     title: 'Backend & APIs',
     icon: 'server',
-    items: ['FastAPI', 'REST APIs', 'WebSockets', 'JWT Authentication', 'Pydantic', 'Async/Await'],
+    items: ['FastAPI', 'REST APIs', 'WebSockets', 'JWT & HMAC Auth', 'Pydantic', 'Pytest'],
   },
   {
     dir: 'databases/',
     title: 'Databases',
     icon: 'database',
-    items: ['PostgreSQL (Self-hosted)', 'SQLAlchemy ORM', 'Schema Design', 'Transactions & Constraints'],
+    items: ['PostgreSQL (Self-hosted)', 'SQLAlchemy ORM', 'Alembic Migrations', 'Transactions & Constraints'],
   },
   {
     dir: 'infrastructure/',
